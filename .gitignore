@@ -6,3 +6,4 @@ __pycache__/
 data/
 models/
 results/*.npz
+nlp_env/
